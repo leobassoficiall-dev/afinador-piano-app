@@ -14,4 +14,3 @@
     "pitchfinder": "^2.3.0"
   }
 }
-Copia todo ese bloque (desde la primera { hasta la última }), pégalo en package.json borrando lo anterior y dale a Commit changes....
